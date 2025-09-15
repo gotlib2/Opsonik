@@ -1,0 +1,27 @@
+{
+  "name": "rehabilitation-questionnaire-bot",
+  "version": "1.0.0",
+  "description": "Telegram бот для оценки необходимости применения реабилитационных мероприятий",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js",
+    "dev": "node bot.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "telegraf",
+    "rehabilitation",
+    "medical",
+    "questionnaire"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3",
+    "telegraf-session-local": "^2.1.1"
+  }
+}
